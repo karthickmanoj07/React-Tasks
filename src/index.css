@@ -1,0 +1,99 @@
+*{
+  padding: 0%;
+  margin: 0%;
+  box-sizing: border-box;
+}
+
+nav{
+  height: 80px;
+  width: 100vw;
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 4px rgb(109, 109, 0) solid;
+  background-color: rgba(255, 255, 0, 0.5);
+  position: fixed;
+  top: 0;
+}
+
+nav input{
+  padding: 10px;
+  border-radius: 8px;
+  outline: none;
+  border: none;
+  width: 500px;
+  font-size: 18px;
+  color: rgb(63, 63, 0);
+  font-family: serif;
+
+  &:focus{
+    border: 2px rgb(109, 109, 0) solid;
+  }
+
+}
+
+main{
+  margin-top: 80px;
+  height: calc(100vh - 80px);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 30px;
+  justify-content: center;
+  overflow: auto;
+}
+
+::-webkit-scrollbar{
+  display: none;
+}
+
+main .card{
+  min-width: 250px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 15px;
+  gap: 10px;
+  box-shadow: 1px 2px 12px rgba(63, 63, 63, 0.7);
+  border-radius: 9px;
+  flex-direction: column;
+  transition: transform 500ms ease-in-out;
+  cursor: pointer;
+
+  &:hover{
+    transform: scale(1.03);
+  }
+}
+
+main > h1{
+  text-transform: capitalize;
+  letter-spacing: 1.3PX;
+  font-family: monospace;
+}
+
+.card img{
+  height: 100px;
+  width: 100px;
+  object-fit: contain;
+  transition: transform 800ms ease-in-out;
+}
+
+.card img:hover{
+  transform: rotate(360deg);
+}
+
+.card h3{
+  color: darkblue;
+  font-family: cursive;
+  text-transform: capitalize;
+}
+
+.card h3>span{
+  color: red;
+  font-family: cursive;
+  text-transform: capitalize;
+}
+
+
+
